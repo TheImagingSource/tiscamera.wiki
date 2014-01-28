@@ -1,0 +1,26 @@
+We offer a range of gstreamer modules to ease he usage of TIS cameras.
+
+Currently only gstreamer 0.10 is supported.
+
+##Modules
+### tiscolorize
+USB color cameras cannot be used in a straight forward manner due to issues in the UVC driver. This modules implements an automatic re-colorization of the retrieved image buffers.
+### tis_auto_exposure
+
+To allow automatic exposure and gain correction
+### tiswhitebalance
+
+Since color cameras only offer bayer images this module tries to automatically correct these issues to allow a correct color display.
+## External Modules
+
+If you are new to gstreamer there are several modules you should be aware of in order to retrieve images.
+### v4l2src
+
+Gstreamer module to retrieve image buffers from v4l2 devices. All USB cameras can be interacted with through this module.
+### aravissrc
+
+To allow interaction with GigE network cameras the aravis library offers a module for video streaming.
+
+### bayer2rgb
+
+For conversion of bayer images to rgb we advise you use this module. 
