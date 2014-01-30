@@ -1,4 +1,3 @@
-
 All cameras are supported through the aravis library. You can find it [here](https://wiki.gnome.org/Aravis).
 
 ## IP Configuration
