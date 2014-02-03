@@ -1,7 +1,7 @@
-our USB cameras are UVC compatible. You can interact with them via the v4l2 driver. It should already be part of your distribution/kernel.
+Our USB cameras are UVC compatible. You can interact with them via the v4l2 driver. It should already be part of your distribution/kernel.
 
 Be aware that due to an error in the uvc driver bayer 8-bit patterns are not correctly interpreted.
-However we will guide you around this problem.
+However, we will guide you around this problem.
 ## USB3
 
 Your camera should work out of the box.
