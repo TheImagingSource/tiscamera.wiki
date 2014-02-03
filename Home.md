@@ -4,7 +4,7 @@ This wiki will give you an general overview over the things you can find in this
 
 ### USB
 
-For an overview over USB cameras go [here](USB_Cameras).
+For an overview over USB cameras go [here](USB-Cameras).
 
 ### Gige
 
