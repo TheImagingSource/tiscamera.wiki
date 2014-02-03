@@ -1,4 +1,3 @@
-
 our USB cameras are UVC compatible. You can interact with them via the v4l2 driver. It should already be part of your distribution/kernel.
 
 Be aware that due to an error in the uvc driver bayer 8-bit patterns are not correctly interpreted.
@@ -20,7 +19,7 @@ This sections assumes you only have one camera connected. If you have more than 
 
 3. Start a video application of your choice.
 
-A general application that is very standard compliant is guvcview. You can install it through your package manager. 
+A general application that is very standard compliant is `guvcview`. You can install it through your package manager. 
 
 Another method to quickly display an image is:
      
