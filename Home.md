@@ -17,4 +17,4 @@ Firewire cameras have native support and work out of the box.
 
 ### Gstreamer
 
-This project contains gstreamer modules that should ease your application development. For more info go [here](Gstreamer_Modules).
+This project contains gstreamer modules that should ease your application development. For more info go [here](Gstreamer-Modules).
