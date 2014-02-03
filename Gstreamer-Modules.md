@@ -1,13 +1,18 @@
-We offer a range of gstreamer modules to ease he usage of TIS cameras.
+We offer a range of gstreamer modules to ease the usage of TIS cameras.
 
 Currently only gstreamer 0.10 is supported.
 
 ##Modules
 ### tiscolorize
 USB color cameras cannot be used in a straight forward manner due to issues in the UVC driver. This modules implements an automatic re-colorization of the retrieved image buffers.
+
 ### tis_auto_exposure
 
-To allow automatic exposure and gain correction
+To allow automatic exposure and gain correction, simply but this somewhere in your gstreamer pipeline
+
+`gst-launch v4l2src ! tis_auto_exposure auto-exposure=true ! ffmpegcolorspace ! xvimagesink
+`
+
 ### tiswhitebalance
 
 Since color cameras only offer bayer images this module tries to automatically correct these issues to allow a correct color display.
