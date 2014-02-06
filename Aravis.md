@@ -39,3 +39,8 @@ If a camera capability is not part of arvcamera (e.g. zoom, iris or focus) you c
 arv_camera_get_device to retrieve a device object that allows a more direct interaction.
 
 Since all capabilities the camera has are part of the genicam xml you can simply take a look at the description by executing 
+`arv-tool-0.4 -n <camera-name> genicam`
+
+The printed information allow you to review how which feature can be addressed.
+
+arv_device_set_integer_feature_value(dev, "Zoom", 0);
