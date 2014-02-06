@@ -4,6 +4,10 @@ For examples on how to use aravis please go to `examples/aravis`.
 
 #### Where to find
 
+You can download aravis under the following link:
+
+https://git.gnome.org/browse/aravis/
+
 #### How to build
 
 call `autogen.sh`
