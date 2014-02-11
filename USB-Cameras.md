@@ -7,8 +7,7 @@ However, we will guide you around this problem.
 Your camera should work out of the box.
 ## USB2
 
-To enable USB2 cameras under linux you need to upload a modified firmware to your camera. You can find the guide to do this here.
-Getting Started
+To enable USB2 cameras under linux you need to upload a modified firmware to your camera. You can find the guide to do this [here](Getting Started with USB cameras).
 
 This sections assumes you only have one camera connected. If you have more than one camera (e.g. because you are working on a laptop with integrated webcam) you may have to change the number of your video device.
 
