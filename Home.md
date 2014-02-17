@@ -8,7 +8,7 @@ For an overview over USB cameras go [here](USB-Cameras).
 
 ### Gige
 
-All GigE cameras are supported via [aravis](https://wiki.gnome.org/Aravis).
+All GigE cameras are supported via [aravis](Aravis).
 For more information go [here](GigE-Cameras).
 
 ### Firewire
