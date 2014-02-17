@@ -12,7 +12,9 @@ https://git.gnome.org/browse/aravis/
 
 call `autogen.sh`
 
-call `configure` depending on what you need you have to call it with different parameter.
+call `configure` 
+
+Depending on what you need you have to call it with different parameter.
 
 The most common are:
 
@@ -41,6 +43,41 @@ arv_camera_get_device to retrieve a device object that allows a more direct inte
 Since all capabilities the camera has are part of the genicam xml you can simply take a look at the description by executing 
 `arv-tool-0.4 -n <camera-name> genicam`
 
-The printed information allow you to review how which feature can be addressed.
+The printed information allows you to review how a feature can be addressed.
 
-arv_device_set_integer_feature_value(dev, "Zoom", 0);
+####Example:
+
+The xml description contains something like:
+
+```Xml
+  <Integer Name="Zoom" NameSpace="Custom">
+    <Extension>
+      <Default>0</Default>
+    </Extension>
+    <Streamable>Yes</Streamable>
+    <pValue>ZoomRegister</pValue>
+    <Min>0</Min>
+    <Max>100</Max>
+  </Integer>
+```
+
+What this tells us, is that the feature "Zoom" is defined as an integer with the range 0 to 100.
+Since ArvCamera does not have a Zoom functionality We have to get the ArvDevice.
+This allows us direct access to all functionality the camera offers.
+
+```C
+    ArvCamera* camera;
+    ArvDevice* device = arv_camera_get_device(camera); /* device for interaction */
+    
+    gint64 min;
+    gint64 max;
+    arv_device_get_integer_feature_bounds(device, "Zoom", &min, &max);          /* Boundaries of Zoom */
+    int current_zoom_value = arv_device_get_integer_feature_value(dev, "Zoom"); /* Current value of Zoom */
+
+    /* Set new value */
+
+    int new_zoom_value = 89;
+    arv_device_set_integer_feature_value(dev, "Zoom", new_zoom_value); /* Current value of Zoom */
+```
+
+This is the same for other features GigE cameras have to offer.
