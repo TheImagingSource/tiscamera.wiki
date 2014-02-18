@@ -8,6 +8,9 @@ You can download aravis under the following link:
 
 https://git.gnome.org/browse/aravis/
 
+**Note:** As of commit [81c8bfb4c26f530615f2dd3c61bc140d9c5362bd](https://git.gnome.org/browse/aravis/commit/?id=81c8bfb4c26f530615f2dd3c61bc140d9c5362bd) aravis has switched to gstreamer-1.0.
+Please download aravis 0.3.1 if you want to use our gstreamer modules.
+
 #### How to build
 
 call `autogen.sh`
