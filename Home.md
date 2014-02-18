@@ -1,6 +1,6 @@
 Welcome to the tiscamera wiki!
 
-This wiki will give you an general overview over the things you can find in this project and how to get images from your camera.
+This wiki will give you a general overview over the things you can find in this project and how to get images from your camera.
 
 ### USB
 
