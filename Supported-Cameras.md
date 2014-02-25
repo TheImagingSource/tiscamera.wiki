@@ -9,7 +9,9 @@ All USB 3.0 cameras are uvc compatible and work out of the box.
 **To see what this means for you see here.**
 
 
-### The Imaging Source USB 2.0 Cameras
+## The Imaging Source USB 2.0 Cameras
+
+### Full Support
 
 * [DFK 22AUC03](http://www.theimagingsource.com/en_US/products/cameras/usb-ccd-color/dfk22auc03/)
 * DFK 22BUC03
@@ -36,7 +38,8 @@ All USB 3.0 cameras are uvc compatible and work out of the box.
 * DMK 72AUC02-AF
 * DMK 72BUC02-AF
 
-Partial support:
+### Partial Support
+
 * DFK 42AUC03
 * DFK 42BUC03
 * DFK 42AUC03-ML
@@ -48,11 +51,11 @@ Partial support:
 * DMK 42BUC03-ML
 * DMM 42BUC02-ML
 
-### The Imaging Source GigE Cameras
+## The Imaging Source GigE Cameras
 
 All cameras can be used via aravis.
 This includes zoom and other features.
 
-### The Imaging Source FireWire Cameras
+## The Imaging Source FireWire Cameras
 
 All FireWire cameras work out of the box with standard Linux drivers.
