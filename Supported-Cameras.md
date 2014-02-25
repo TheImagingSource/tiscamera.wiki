@@ -53,8 +53,7 @@ All USB 3.0 cameras are uvc compatible and thus work out of the box.
 
 ## The Imaging Source GigE Cameras
 
-All cameras can be used via aravis.
-This includes zoom and other features.
+All GigE cameras can be used via aravis. This includes zoom and other features.
 
 ## The Imaging Source FireWire Cameras
 
