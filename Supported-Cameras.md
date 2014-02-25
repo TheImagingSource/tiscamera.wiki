@@ -6,8 +6,6 @@ All USB 3.0 cameras are uvc compatible and thus work out of the box.
 
 **NOTE: The uvc driver currently does not interpret bayer patterns correctly.**
 
-**To see what this means for you see here.**
-
 
 ## The Imaging Source USB 2.0 Cameras
 
