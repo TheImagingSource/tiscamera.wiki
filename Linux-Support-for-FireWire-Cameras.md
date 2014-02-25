@@ -1,0 +1,1 @@
+FireWire camera run out of the box.
