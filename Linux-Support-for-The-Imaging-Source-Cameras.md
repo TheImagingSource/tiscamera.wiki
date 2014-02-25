@@ -23,4 +23,4 @@ The Imaging Source FireWire cameras work out of the box on Linux. No further sof
 
 You can also use The Imaging Source cameras via Gstreamer. This significantly simplifies application development.
 
-Please refer to [this guide](Gstreamer-Modules).
+Please refer to [this guide](Linux Support for Gstreamer Modules).
