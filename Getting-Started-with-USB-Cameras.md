@@ -1,6 +1,16 @@
-You will need a machine with a recent Linux distribution to follow the steps in this document. The distribution used to generate these instructions was Ubuntu 12.04 (precise). It is also assumed that you are able to compile code on this machine and have all relevant development headers ( like libusb 0.1) installed.
+You will need a machine with a recent Linux distribution to follow the steps in this document.
+
+The distribution used to generate these instructions was Ubuntu 12.04 (precise).
+
+First of all, ensure that your machine has the required dependencies:
+
+`sudo apt-get install git build-essential pkg-config libglib2.0-dev libusb-dev guvcview`
+
+You can now ready to follow the steps in this document.
 
 It is advised to only have one camera connected at a time to prevent confusion.
+
+
 
 ## Supported Cameras
 The cameras supported right now are the DFK 72UC02, DMK 72UC02, DFK 22UC03 and DMK 22UC03. The DFK/DMK 42UC02 will be supported in the near future.
