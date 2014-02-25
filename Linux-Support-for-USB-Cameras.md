@@ -15,7 +15,7 @@ This sections assumes you only have one camera connected. If you have more than 
 
 1. Connect your camera.
 
-2. run ` ls /dev/video0 `
+2. Run ` ls /dev/video0 `
   If the device exists your camera is identified correctly.
 
 3. Start a video application of your choice.
