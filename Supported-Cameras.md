@@ -1,6 +1,6 @@
 Below is a list of The Imaging Source cameras, which work on Linux. Should the camera you wish to use not be listed below, please contact us [by telephone](http://www.theimagingsource.com/en_US/company/locations/) or [by e-mail](http://www.theimagingsource.com/en_US/company/contact/).
 
-### The Imaging Source USB 3.0 Cameras
+## The Imaging Source USB 3.0 Cameras
 
 All USB 3.0 cameras are uvc compatible and thus work out of the box.
 
