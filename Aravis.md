@@ -1,23 +1,22 @@
 The aravis library is used for interacting with The Imaging Source GigE cameras.
 
-For examples on how to use aravis please go to `examples/aravis`.
+For examples on how to use aravis please take a look at `examples/aravis`.
 
-#### Where to find
+#### Where to Download
 
-You can download aravis under the following link:
+You can download aravis at:
 
 https://git.gnome.org/browse/aravis/
 
-**Note:** As of commit [81c8bfb4c26f530615f2dd3c61bc140d9c5362bd](https://git.gnome.org/browse/aravis/commit/?id=81c8bfb4c26f530615f2dd3c61bc140d9c5362bd) aravis has switched to gstreamer-1.0.
-Please download aravis 0.3.1 if you want to use our gstreamer modules.
+**Note:** As of commit [81c8bfb4c26f530615f2dd3c61bc140d9c5362bd](https://git.gnome.org/browse/aravis/commit/?id=81c8bfb4c26f530615f2dd3c61bc140d9c5362bd) aravis has switched to gstreamer-1.0. Please download aravis 0.3.1, if you want to use our gstreamer modules.
 
-#### How to build
+#### How to Build
 
 call `autogen.sh`
 
 call `configure` 
 
-Depending on what you need you have to call it with different parameter.
+Depending on what you need, you have to call it with different parameter.
 
 The most common are:
 
@@ -43,14 +42,14 @@ If you want to see the actual compile commands
 If a camera capability is not part of arvcamera (e.g. zoom, iris or focus) you can use
 arv_camera_get_device to retrieve a device object that allows a more direct interaction.
 
-Since all capabilities the camera has are part of the genicam xml you can simply take a look at the description by executing 
+Since all capabilities the camera has are part of the genicam XML file, you can simply take a look at the description by executing 
 `arv-tool-0.4 -n <camera-name> genicam`
 
 The printed information allows you to review how a feature can be addressed.
 
 ####Example:
 
-The xml description contains something like:
+The XML description contains something like:
 
 ```Xml
   <Integer Name="Zoom" NameSpace="Custom">
@@ -65,7 +64,7 @@ The xml description contains something like:
 ```
 
 What this tells us, is that the feature "Zoom" is defined as an integer with the range 0 to 100.
-Since ArvCamera does not have a Zoom functionality We have to get the ArvDevice.
+Since ArvCamera does not offer zoom functionality, we have to get the ArvDevice.
 This allows us direct access to all functionality the camera offers.
 
 ```C
