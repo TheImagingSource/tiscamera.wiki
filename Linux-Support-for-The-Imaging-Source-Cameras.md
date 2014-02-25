@@ -19,6 +19,6 @@ Please refer to [this guide](Linux Support for GigE Cameras), which details step
 The Imaging Source FireWire cameras work out of the box on Linux. No further software is required.
 
 
-## Linux Support for Gstreamer Devices
+## Linux Support for Gstreamer Modules
 
 You can also use The Imaging Source cameras via Gstreamer. This significantly simplifies application development. Please refer to [this guide](Gstreamer-Modules).
