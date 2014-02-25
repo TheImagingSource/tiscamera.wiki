@@ -4,7 +4,7 @@ Turn down the gain.
 
 ## My Image Has a Green Stain
 
-You need to turn white balance up or on.
+Turn white balance up or on.
 
 ## My Image Is Too Dark
 
