@@ -1,7 +1,9 @@
-All cameras are supported through the [aravis library](Aravis).
+The Imaging Source cameras are supported on Linux via [aravis library](Aravis).
 
 ## IP Configuration
 
-Per factory settings all cameras are shipped with DHCP enabled. If neither a static IP is defined nor a DHCP server can be found the camera automatically uses a LLA address.
+The Imaging Source cameras ship with DHCP enabled as default.
 
-If there are problems with camera-ip-conf not finding the camera, please consult the README of camera-ip-conf to rule out the most common mistakes. 
+If neither a static IP address is defined, nor a DHCP server can be found in the local network, the camera automatically uses a LLA address.
+
+If there are problems with camera-ip-conf not finding the camera, please consult the README of camera-ip-conf to rule out the most common mistakes.
