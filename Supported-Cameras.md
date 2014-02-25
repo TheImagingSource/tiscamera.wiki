@@ -1,4 +1,4 @@
-Here is a list of cameras that work on Linux. If your camera is not listed, write us a mail, so we can see what the problem is.
+Below is a list of The Imaging Source cameras, which work on Linux. Should the camera you wish to use not be listed below, please contact us [by telephone](http://www.theimagingsource.com/en_US/company/locations/) or [by e-mail](http://www.theimagingsource.com/en_US/company/contact/).
 
 ### The Imaging Source USB 3.0 Cameras
 
