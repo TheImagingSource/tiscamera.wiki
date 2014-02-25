@@ -6,7 +6,9 @@ The Imaging Source USB 3.0 cameras work out of the box. No further software is r
 
 ## USB 2.0 Cameras
 
-To use The Imaging Source USB 2.0 cameras on Linux, you first need to upload a modified firmware to your camera. You can find the guide to do this [here](Getting Started with USB cameras).
+To use The Imaging Source USB 2.0 cameras on Linux, you first need to upload a modified firmware to your camera.
+
+Please follow the steps in the [Getting Started with USB Cameras](Getting Started with USB cameras) guide.
 
 This sections assumes you only have one camera connected. If you have more than one camera (e.g. because you are working on a laptop with integrated webcam) you may have to change the number of your video device.
 
