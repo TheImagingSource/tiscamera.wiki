@@ -2,8 +2,8 @@
 
 The Imaging Source provides a datasheet for the sensor in every camera at:
 
-- (http://archive.theimagingsource.com/en_US/publications/sensors-cmos/)[Datasheets for CMOS Sensors]
-- (http://archive.theimagingsource.com/en_US/publications/sensors-ccd)[Datasheets for CCD Sensors]
+- (Datasheets for CMOS Sensors)[http://archive.theimagingsource.com/en_US/publications/sensors-cmos/]
+- (Datasheets for CCD Sensors)[http://archive.theimagingsource.com/en_US/publications/sensors-ccd]
 
 
 If that does not help send us a mail
