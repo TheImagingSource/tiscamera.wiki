@@ -11,7 +11,7 @@ Please refer to [this guide](Linux Support for USB Cameras), which details steps
 
 The Imaging Source GigE cameras are officially supported on Linux via [aravis](Aravis).
 
-Please refer to [this guide](GigE-Cameras), which details steps for GigE cameras.
+Please refer to [this guide](Linux Support for GigE Cameras), which details steps for GigE cameras.
 
 
 ## Linux Support for FireWire Cameras
