@@ -11,7 +11,7 @@ All USB 3.0 cameras are uvc compatible and work out of the box.
 
 ### The Imaging Source USB 2.0 Cameras
 
-* DFK 22AUC03
+* [DFK 22AUC03](http://www.theimagingsource.com/en_US/products/cameras/usb-ccd-color/dfk22auc03/)
 * DFK 22BUC03
 * DFK 22AUC03-ML
 * DFK 22BUC03-ML
