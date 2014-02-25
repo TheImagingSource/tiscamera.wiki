@@ -1,12 +1,12 @@
 The Imaging Source USB cameras are UVC compatible. You can interact with them via the v4l2 driver. It should already be part of your distribution/kernel. Please note, however, that due to an error in the uvc driver, bayer 8-bit patterns are not correctly interpreted. We will guide you around this problem.
 
-## Linux Support for USB 3.0 Cameras
+## USB 3.0 Cameras
 
 The Imaging Source USB 3.0 cameras work out of the box. No further software is required.
 
-## Linux Support for USB 2.0 Cameras
+## USB 2.0 Cameras
 
-To use USB 2.0 cameras on Linux, you first need to upload a modified firmware to your camera. You can find the guide to do this [here](Getting Started with USB cameras).
+To use The Imaging Source USB 2.0 cameras on Linux, you first need to upload a modified firmware to your camera. You can find the guide to do this [here](Getting Started with USB cameras).
 
 This sections assumes you only have one camera connected. If you have more than one camera (e.g. because you are working on a laptop with integrated webcam) you may have to change the number of your video device.
 
