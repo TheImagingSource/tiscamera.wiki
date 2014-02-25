@@ -50,11 +50,10 @@ Check if the tool is working and detects your camera correctly:
 
 To be able to use the camera with standard software, you need to switch the interface mode to UVC mode and the color format to monochrome.
 
-**!!! IMPORTANT !!!**
-Even when you have a color camera you still have to use the monochrome firmware.
+**IMPORTANT:**
+Even if you have a color camera, you still have to use the monochrome firmware.
 This is because the UVC driver does not correctly propagate the image formats.
-The image your color camera gives out will still be in color, you only have to declare it as such.
-
+The image your color camera outputs will still be in color, you only have to declare it as such.
 
 Select the correct firmware version according to your camera model. The firmware tool will reject a firmware file that does not match your camera.
 
@@ -62,7 +61,7 @@ For the Dxx 72UC cameras, use the following command:
 
 `sudo ./euvccam-fw -u files/dmk72uc02_129.euvc `
 
-for the Dxx 22UC cameras, use the following command:
+For the Dxx 22UC cameras, use the following command:
 
 `sudo ./euvccam-fw -u files/dmk22uc03_135.euvc `
  
@@ -120,7 +119,8 @@ Lets check whether it worked:
 > Flags: 1  
 
 The PID is 0x8307 now and Flags are set to 1 which indicates that the UVC mode is in effect.
-### Returning to factory defaults
+
+### Returning to Factory Defaults
 
 To undo the modifications above, you can upload a backup of the EEprom image that was created during the firmware update.
 
@@ -129,4 +129,4 @@ This is done by running the following command:
  `tiscamera/tools/euvccam-fw$ sudo ./euvccam-fw -u backups/backup_0.euvc `
  
 
-Note: You may need to change the backup number if you uploaded more than one backup!
+Note: You may need to change the backup number, if you uploaded more than one backup!
