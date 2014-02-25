@@ -1,1 +1,1 @@
-FireWire camera run out of the box.
+The Imaging Source FireWire cameras run out of the box on Linux.
