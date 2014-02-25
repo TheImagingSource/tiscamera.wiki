@@ -1,5 +1,13 @@
-Here is a list of cameras that work on Linux.
-If your camera is not listed, write us a mail, so we can see what the problem is.
+Here is a list of cameras that work on Linux. If your camera is not listed, write us a mail, so we can see what the problem is.
+
+### The Imaging Source USB 3.0 Cameras
+
+All USB 3.0 cameras are uvc compatible and work out of the box.
+
+**NOTE: The uvc driver currently does not interpret bayer patterns correctly.**
+
+**To see what this means for you see here.**
+
 
 ### The Imaging Source USB 2.0 Cameras
 
@@ -39,14 +47,6 @@ Partial support:
 * DMK 42AUC03-ML
 * DMK 42BUC03-ML
 * DMM 42BUC02-ML
-
-### The Imaging Source USB 3.0 Cameras
-
-All USB 3.0 cameras are uvc compatible and work out of the box.
-
-**NOTE: The uvc driver currently does not interpret bayer patterns correctly.**
-
-**To see what this means for you see here.**
 
 ### The Imaging Source GigE Cameras
 
