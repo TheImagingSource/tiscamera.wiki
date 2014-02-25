@@ -2,10 +2,10 @@ You will need a machine with a recent Linux distribution to follow the steps in 
 
 It is advised to only have one camera connected at a time to prevent confusion.
 
-### Supported cameras
+## Supported Cameras
 The cameras supported right now are the DFK 72UC02, DMK 72UC02, DFK 22UC03 and DMK 22UC03. The DFK/DMK 42UC02 will be supported in the near future.
 
-###Getting and building the firmware tool
+## Getting and Building the Firmware Tool
 Lets start with getting the current version of the tools and software. CD into a working directory and run the following command: (Note: You need to have git installed)
 
 `git clone git@github.com:TheImagingSource/tiscamera.git`
@@ -36,9 +36,9 @@ Check if the tool is working and detects your camera correctly:
 > Flags: 0  
  
 
-###Switch camera interface mode and color format
+## Switch Camera Interface Mode and Color Format
 
-To be able to use the camera with standard software, you need to switch the interface mode to UVC mode and the colorformat to monochrome.
+To be able to use the camera with standard software, you need to switch the interface mode to UVC mode and the color format to monochrome.
 
 **!!! IMPORTANT !!!**
 Even when you have a color camera you still have to use the monochrome firmware.
