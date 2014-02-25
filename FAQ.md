@@ -1,7 +1,10 @@
 ### Do you have information about the sensor, etc.?
 
-Take a look here:
-http://archive.theimagingsource.com/en_US/publications/corporate/
+The Imaging Source provides a datasheet for the sensor in every camera at:
+
+- [http://archive.theimagingsource.com/en_US/publications/sensors-cmos/](Datasheets for CMOS Sensors)
+- [http://archive.theimagingsource.com/en_US/publications/sensors-ccd](Datasheets for CCD Sensors)
+
 
 If that does not help send us a mail
 http://www.theimagingsource.com/en_US/company/contact/
