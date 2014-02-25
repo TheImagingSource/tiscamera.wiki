@@ -16,7 +16,7 @@ It is advised to only have one camera connected at a time to prevent confusion.
 The cameras supported right now are the DFK 72UC02, DMK 72UC02, DFK 22UC03 and DMK 22UC03. The DFK/DMK 42UC02 will be supported in the near future.
 
 ## Getting and Building the Firmware Tool
-Lets start with getting the current version of the tools and software. CD into a working directory and run the following command: (Note: You need to have git installed)
+Lets start with getting the current version of the tools and software. CD into a working directory and run the following command:
 
 `git clone git@github.com:TheImagingSource/tiscamera.git`
  
