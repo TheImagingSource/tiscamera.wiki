@@ -16,7 +16,7 @@ Please refer to [this guide](GigE-Cameras), which details steps for GigE cameras
 
 ## Linux Support for FireWire Cameras
 
-The Imaging Source FireWire cameras work out of the box. No further software is required.
+The Imaging Source FireWire cameras work out of the box on Linux. No further software is required.
 
 
 ## Linux Support for Gstreamer Devices
