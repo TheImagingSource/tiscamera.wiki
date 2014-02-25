@@ -1,4 +1,3 @@
-
 You will need a machine with a recent Linux distribution to follow the steps in this document. The distribution used to generate these instructions was Ubuntu 12.04 (precise). It is also assumed that you are able to compile code on this machine and have all relevant development headers ( like libusb 0.1) installed.
 
 It is advised to only have one camera connected at a time to prevent confusion.
