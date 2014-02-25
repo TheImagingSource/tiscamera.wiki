@@ -1,7 +1,7 @@
-Here is a list of cameras that work under linux.
+Here is a list of cameras that work on Linux.
 If your camera is not listed, write us a mail, so we can see what the problem is.
 
-### USB2.0
+### The Imaging Source USB 2.0 Cameras
 
 * DFK 22AUC03
 * DFK 22BUC03
@@ -40,16 +40,19 @@ Partial support:
 * DMK 42BUC03-ML
 * DMM 42BUC02-ML
 
-### USB3.0
-All USB3.0 cameras are uvc compatible and work out of the box.
+### The Imaging Source USB 3.0 Cameras
+
+All USB 3.0 cameras are uvc compatible and work out of the box.
 
 **NOTE: The uvc driver currently does not interpret bayer patterns correctly.**
 
 **To see what this means for you see here.**
 
-### GigE
-All cameras can be used via aravis.
-This includes zoom and other functionalities.
+### The Imaging Source GigE Cameras
 
-### Firewire
-All firewire cameras work out of the box with standard linux drivers.
+All cameras can be used via aravis.
+This includes zoom and other features.
+
+### The Imaging Source FireWire Cameras
+
+All FireWire cameras work out of the box with standard Linux drivers.
