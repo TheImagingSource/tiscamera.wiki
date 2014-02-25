@@ -1,6 +1,6 @@
 The Imaging Source cameras which are officially supported on Linux are listed below.
 
-Should the camera you wish to use not be listed below, please contact us [by telephone](http://www.theimagingsource.com/en_US/company/locations/) or [by e-mail](http://www.theimagingsource.com/en_US/company/contact/).
+Should the camera you wish to use on Linux not be listed below, please contact us [by telephone](http://www.theimagingsource.com/en_US/company/locations/) or [by e-mail](http://www.theimagingsource.com/en_US/company/contact/).
 
 ## The Imaging Source USB 3.0 Cameras
 
