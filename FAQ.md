@@ -1,4 +1,4 @@
-### Do you have information about the sensor, etc.?
+### Do You Have Information about the Sensor?
 
 The Imaging Source provides a datasheet for the sensor in every camera at:
 
@@ -6,9 +6,6 @@ The Imaging Source provides a datasheet for the sensor in every camera at:
 - [Datasheets for CCD Sensors](http://archive.theimagingsource.com/en_US/publications/sensors-ccd)
 
 
-If that does not help send us a mail
-http://www.theimagingsource.com/en_US/company/contact/
-
-### The image does not look as expected
+### Why Does the Image Look so Bad?
 
 Take a look at [our common image problems](Common-Image-Problems).
