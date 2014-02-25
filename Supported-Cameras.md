@@ -2,7 +2,7 @@ Below is a list of The Imaging Source cameras, which work on Linux. Should the c
 
 ### The Imaging Source USB 3.0 Cameras
 
-All USB 3.0 cameras are uvc compatible and work out of the box.
+All USB 3.0 cameras are uvc compatible and thus work out of the box.
 
 **NOTE: The uvc driver currently does not interpret bayer patterns correctly.**
 
