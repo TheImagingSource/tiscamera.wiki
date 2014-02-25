@@ -9,13 +9,16 @@ Please refer to [this guide](USB-Cameras), which details steps for USB 3.0 and U
 
 ## Linux Support for GigE Cameras
 
-All GigE cameras are supported via [aravis](Aravis).
-For more information go [here](GigE-Cameras).
+The Imaging Source GigE cameras are officially supported on Linux via [aravis](Aravis).
+
+Please refer to [here](GigE-Cameras), which details steps for GigE cameras.
+
 
 ## Linux Support for FireWire Cameras
 
-FireWire cameras have native support and work out of the box.
+The Imaging Source FireWire cameras work out of the box. No further software is required.
+
 
 ## Linux Support for Gstreamer Devices
 
-This project contains gstreamer modules that should ease your application development. For more info go [here](Gstreamer-Modules).
+You can also use The Imaging Source cameras via Gstreamer. This significantly simplifies application development. Please refer to [here](Gstreamer-Modules).
