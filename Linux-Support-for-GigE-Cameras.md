@@ -1,4 +1,4 @@
-The Imaging Source cameras are supported on Linux via [aravis library](Aravis).
+The Imaging Source cameras are supported on Linux via the [aravis library](Aravis).
 
 ## IP Configuration
 
