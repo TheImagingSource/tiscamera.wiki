@@ -1,4 +1,4 @@
-We offer a range of gstreamer modules to ease the usage of TIS cameras.
+We offer a range of gstreamer modules to ease the usage of The Imaging Source cameras.
 
 Currently only gstreamer 0.10 is supported.
 
