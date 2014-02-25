@@ -1,4 +1,4 @@
-The aravis library is used for interacting with GigE cameras.
+The aravis library is used for interacting with The Imaging Source GigE cameras.
 
 For examples on how to use aravis please go to `examples/aravis`.
 
