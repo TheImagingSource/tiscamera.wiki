@@ -1,12 +1,15 @@
-### My image is grainy
-Set your gain lower.
+## My Image Is Grainy
 
-### My image has a green stain
-You need whitebalance.
+Turn down the gain.
 
-### My image is dark
+## My Image Has a Green Stain
+
+You need to turn white balance up or on.
+
+## My Image Is Too Dark
+
 As a rule of thumb:
 
-1. Open your iris.
-2. Turn exposure up - keep in mind that high framerates limit the exposure time that is possible.
-3. Turn gain up - This can create artifacts in the image
+1. Open the iris of the camera.
+2. Turn up exposure. Keep in mind that high frame rates limit the exposure time that is possible.
+3. Turn up gain. This can create artifacts in the image.
