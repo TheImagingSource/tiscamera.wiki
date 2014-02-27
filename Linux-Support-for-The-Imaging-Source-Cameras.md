@@ -16,7 +16,7 @@ Please refer to [Linux Support for GigE Cameras](Linux-Support-for-GigE-Cameras)
 
 ## FireWire Cameras
 
-The Imaging Source FireWire cameras work out of the box on Linux.
+The Imaging Source FireWire cameras run out of the box on Linux.
 
 Please refer to [Linux Support for FireWire Cameras](Linux-Support-for-FireWire-Cameras),
 
