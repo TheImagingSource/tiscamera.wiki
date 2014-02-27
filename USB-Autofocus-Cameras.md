@@ -1,4 +1,4 @@
-## The autofocus module is corrently only supported for Dxx 72UC02 cameras
+Currently, the autofocus module is only supported for Dxx 72UC02 cameras
 
 ## Usage
 
