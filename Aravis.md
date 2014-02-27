@@ -2,7 +2,7 @@ The aravis library is used for interacting with The Imaging Source GigE cameras.
 
 For examples on how to use aravis please take a look at `examples/aravis`.
 
-#### Where to Download
+## Where to Download
 
 You can download aravis at:
 
@@ -10,7 +10,7 @@ https://git.gnome.org/browse/aravis/
 
 **Note:** As of commit [81c8bfb4c26f530615f2dd3c61bc140d9c5362bd](https://git.gnome.org/browse/aravis/commit/?id=81c8bfb4c26f530615f2dd3c61bc140d9c5362bd) aravis has switched to gstreamer-1.0. Please download aravis 0.3.1, if you want to use our gstreamer modules.
 
-#### How to Build
+## How to Build
 
 call `autogen.sh`
 
