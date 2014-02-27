@@ -25,4 +25,4 @@ Please refer to [Linux Support for FireWire Cameras](Linux-Support-for-FireWire-
 
 You can also use The Imaging Source cameras via Gstreamer. This significantly simplifies application development.
 
-Please refer to [this guide](Linux Support for Gstreamer Modules).
+Please refer to [Linux Support via Gstreamer Modules](Linux-Support-via-Gstreamer-Modules).
