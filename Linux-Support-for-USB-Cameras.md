@@ -2,7 +2,9 @@ The Imaging Source USB cameras are UVC compatible. You can interact with them vi
 
 ## USB 3.0 Cameras
 
-The Imaging Source USB 3.0 cameras work out of the box. No further software is required.
+The Imaging Source USB 3.0 cameras run out of the box on Linux.
+
+No further software or configuration is required.
 
 ## USB 2.0 Cameras
 
