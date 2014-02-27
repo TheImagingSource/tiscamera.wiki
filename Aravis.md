@@ -37,7 +37,7 @@ non-c based languages like Python or Perl.
 If you want to see the actual compile commands
 
 
-#### General approach
+## General Approach
 
 If a camera capability is not part of arvcamera (e.g. zoom, iris or focus) you can use
 arv_camera_get_device to retrieve a device object that allows a more direct interaction.
@@ -47,7 +47,7 @@ Since all capabilities the camera has are part of the genicam XML file, you can 
 
 The printed information allows you to review how a feature can be addressed.
 
-####Example:
+## Example:
 
 The XML description contains something like:
 
