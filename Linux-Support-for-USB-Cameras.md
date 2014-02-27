@@ -1,4 +1,6 @@
-The Imaging Source USB cameras are UVC compatible. You can interact with them via the v4l2 driver. This should already be part of your distribution/kernel. Please note, however, that due to an error in the uvc driver, bayer 8-bit patterns are not correctly interpreted. We will guide you around this problem.
+The Imaging Source USB cameras are UVC compatible. You can interact with them via the v4l2 driver. This should already be part of your distribution/kernel.
+
+Please note, however, that due to an error in the uvc driver, bayer 8-bit patterns are not correctly interpreted. For a work around, please see below.
 
 ## USB 3.0 Cameras
 
