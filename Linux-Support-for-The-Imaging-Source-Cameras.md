@@ -4,7 +4,7 @@ This repository is maintained by The Imaging Source, and it provides the officia
 
 The Imaging Source USB cameras are officially supported on Linux.
 
-Please refer to [this guide](Linux Support for USB Cameras), which details steps for USB 3.0 and USB 2.0 cameras.
+Please refer to [this guide](Linux-Support-for-USB-Cameras), which details steps for USB 3.0 and USB 2.0 cameras.
 
 
 ## GigE Cameras
