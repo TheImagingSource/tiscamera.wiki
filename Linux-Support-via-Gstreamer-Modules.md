@@ -10,12 +10,14 @@ USB color cameras cannot be used in a straight forward manner due to issues in t
 
 To allow automatic exposure and gain correction, simply but this somewhere in your gstreamer pipeline
 
-`gst-launch v4l2src ! tis_auto_exposure auto-exposure=true ! ffmpegcolorspace ! xvimagesink
-`
+`gst-launch v4l2src ! tis_auto_exposure auto-exposure=true ! ffmpegcolorspace ! xvimagesink`
 
 ### tiswhitebalance
 
 Since color cameras only offer bayer images this module tries to automatically correct these issues to allow a correct color display.
+
+`gst-launch v4l2src ! tiscolorize ! tiswhitebalance ! bayer2rgb ! ffmpegcolorspace ! xvimagesink`
+
 ## External Modules
 
 If you are new to gstreamer there are several modules you should be aware of in order to retrieve images.
