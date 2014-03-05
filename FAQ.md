@@ -4,7 +4,7 @@ The Imaging Source provides a datasheet for the sensor in every camera at:
 
 - [Datasheets for CMOS Sensors](http://archive.theimagingsource.com/en_US/publications/sensors-cmos/)
 - [Datasheets for CCD Sensors](http://archive.theimagingsource.com/en_US/publications/sensors-ccd)
-
+- [Camera Whitepapers](http://archive.theimagingsource.com/en_US/publications/whitepapers-cameras)
 
 ### Why Does the Image Look so Bad?
 
