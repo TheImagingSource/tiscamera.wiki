@@ -12,7 +12,7 @@ file and a special tool ("uvcdynctrl") that uses this XML description
 to configure the driver.
 
 
-== Getting the uvcdynctrl tool ==
+## Getting the uvcdynctrl tool 
 
 The uvcdynctrl tool is part of the libwebcam package. You can download
 and build the library as well as the tool from this location:
@@ -37,8 +37,7 @@ https://github.com/TheImagingSource/tiscamera/tree/master/data/uvc-extensions
 
 To configure the driver, call uvcdynctrl like this:
 
-<pre>
-sudo uvcdynctrl  -i tisEUVC.xml -d /dev/video
-</pre>
+`sudo uvcdynctrl  -i tisEUVC.xml -d /dev/video`
+
 
 *Note:* You might need to replace /dev/video with the device name of the camera if there is more than one video device present in the system.
