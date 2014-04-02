@@ -10,8 +10,8 @@ You can now ready to follow the steps in this document.
 
 It is advised to only have one camera connected at a time to prevent confusion.
 
-
-
+**Important: Please only follow these steps if you want to use the camera under linux.
+If you want to use your camera under windows we advice to return to your original firmware.**
 
 
 ## Getting and Building the Firmware Tool
