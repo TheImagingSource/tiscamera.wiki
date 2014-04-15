@@ -58,17 +58,17 @@ Select the correct firmware version according to your camera model. The firmware
 
 For the Dxx 72UC cameras, use the following command:
 
-`sudo ./euvccam-fw -u files/dmk72uc02_129.euvc `
+`sudo ./euvccam-fw -u ../../data/firmware/usb2/dmk72uc02_129.euvc `
 
 For the Dxx 22UC cameras, use the following command:
 
-`sudo ./euvccam-fw -u files/dmk22uc03_135.euvc `
+`sudo ./euvccam-fw -u ../../data/firmware/usb2/dmk22uc03_135.euvc `
  
 
 You should get an output similar to this:
 
 > firmware basename: 'files/dfk72uc02_[0-9]*.euvc'  
-> ->using file: 'files/dmk72uc02_129.euvc'  
+> ->using file: 'dmk72uc02_129.euvc'  
 > ->backup file: 'backups/backup_0.euvc'  
 > Upload firmware version: 129  
 > Creating backup file...  
