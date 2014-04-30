@@ -1,3 +1,6 @@
+**If you have a CCD camera you do not need a firmware update but simply need to tell the driver
+that it should handle the camera. If you want to know how to do that [go here](https://github.com/TheImagingSource/tiscamera/wiki/UDEV-Rules).**
+
 You will need a machine with a recent Linux distribution to follow the steps in this document.
 
 The distribution used to generate these instructions was Ubuntu 12.04 (precise).
