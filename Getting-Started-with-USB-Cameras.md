@@ -20,7 +20,7 @@ If you want to use your camera under Windows we advice to return to your origina
 ## Getting and Building the Firmware Tool
 Lets start with getting the current version of the tools and software. CD into a working directory and run the following command:
 
-`git clone git@github.com:TheImagingSource/tiscamera.git`
+`git clone https://github.com/TheImagingSource/tiscamera.git`
  
 You should get some output similar to this:
 
