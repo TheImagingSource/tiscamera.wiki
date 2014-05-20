@@ -8,8 +8,6 @@ You can download aravis at:
 
 https://git.gnome.org/browse/aravis/
 
-**Note:** As of commit [81c8bfb4c26f530615f2dd3c61bc140d9c5362bd](https://git.gnome.org/browse/aravis/commit/?id=81c8bfb4c26f530615f2dd3c61bc140d9c5362bd) aravis has switched to gstreamer-1.0. Please download aravis 0.3.1, if you want to use our gstreamer modules.
-
 ## How to Build
 
 call `autogen.sh`
@@ -26,6 +24,9 @@ Builds the aravis example application that allows basic interaction with your ca
 #####--enable-gst-plugin
 Build the aravis gstreamer plugin.
 
+#####--enable-gst-plugin-0.10
+Build the aravis gstreamer-0.10 plugin.
+
 #####--enable-gtk-doc
 Build the aravis documentation.
 
@@ -36,6 +37,7 @@ non-c based languages like Python or Perl.
 #####--disable-silent-rules
 If you want to see the actual compile commands
 
+For an overview over all available arguments try `configure --help`
 
 ## General Approach
 
