@@ -8,6 +8,42 @@ You can download aravis at:
 
 https://git.gnome.org/browse/aravis/
 
+## Dependencies
+
+You will not only need the concerning libraries, but also the corresponding development header.
+
+The names of the actual packages that can be installed through your package-manager may vary.
+Please be aware, that Debian and its derivatives ship header files (that are needed for compilation) in separate packages (usually {package-name}-dev).
+
+An overview can be found in the configure.ac (if you know what to look for)
+
+##### Aravis Requirements
+glib-2.0 >= 2.26  
+gobject-2.0  
+gio-2.0  
+libxml-2.0  
+thread-2.0  
+zlib
+
+##### Aravis Gstreamer Requirements
+
+gstreamer-base-1.0  
+gstreamer-app-1.0
+
+##### Aravis Gstreamer-0.10 Requirements
+
+gstreamer-base-0.10  
+gstreamer-app-0.10
+
+##### Aravis Viewer Requirements
+
+Additionally to the 'Aravis Gstreamer Requirements' you will need:
+
+gstreamer-video-1.0  
+gtk+-3.0  
+libnotify  
+
+
 ## How to Build
 
 call `autogen.sh`
