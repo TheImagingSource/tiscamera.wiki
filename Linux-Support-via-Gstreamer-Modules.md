@@ -2,6 +2,9 @@ We offer a range of gstreamer modules to ease the usage of The Imaging Source ca
 
 Currently only gstreamer 0.10 is supported.
 
+For useful environment variables take a look at [the gstreamer documentation](http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gstreamer/html/gst-running.html).
+It describes how to use plugins without installation and how to retrieve more information for debugging purposes.
+
 ##Modules
 ### tiscolorize
 USB color cameras cannot be used in a straight forward manner due to issues in the UVC driver. This modules implements an automatic re-colorization of the retrieved image buffers.
