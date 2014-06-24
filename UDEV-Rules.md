@@ -6,7 +6,7 @@ To install the udev rules execute the following commands in :
 
 ```
 cd tiscamera
-sudo cp data/udev/80-theimaginsource-cameras.rules /etc/udev/rules.d/
+sudo cp data/udev/80-theimagingsource-cameras.rules /etc/udev/rules.d/
 sudo service udev restart
 ```
 
