@@ -37,7 +37,10 @@ https://github.com/TheImagingSource/tiscamera/tree/master/data/uvc-extensions
 
 To configure the driver, call uvcdynctrl like this:
 
-`sudo uvcdynctrl  -i tisEUVC.xml -d /dev/video`
+For usb2 cameras:
+`sudo uvcdynctrl  -i tisEUVC.xml -d /dev/video0`
 
+For usb3 cameras:
+`sudo uvcdynctrl -i usb3.xml -d /dev/video0`
 
-*Note:* You might need to replace /dev/video with the device name of the camera if there is more than one video device present in the system.
+*Note:* You might need to replace /dev/video0 with the device name of the camera if there is more than one video device present in the system.
