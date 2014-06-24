@@ -44,3 +44,14 @@ For usb3 cameras:
 `sudo uvcdynctrl -i usb3.xml -d /dev/video0`
 
 *Note:* You might need to replace /dev/video0 with the device name of the camera if there is more than one video device present in the system.
+
+### Permanent Solution
+
+If do not want to load the extension units manually you can do the following:
+
+```
+sudo mkdir /usr/share/uvcdynctrl/data/199e
+sudo cp <tiscamera>/data/uvc-extensions/*.xml /usr/share/uvcdynctrl/data/199e
+```
+
+Now everytime you connect a camera the uvc extension units should load automatically.
