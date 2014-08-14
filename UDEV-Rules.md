@@ -1,4 +1,6 @@
-Cameras like DMK41 already have a uvc mode but do not tell the computer 
+Cameras like DMK41 already have a uvc mode but do not tell the operating system about this fact.
+
+**The udev rules are only required for USB2.0 CCD cameras.**
 
 ## Installing udev rules
 
