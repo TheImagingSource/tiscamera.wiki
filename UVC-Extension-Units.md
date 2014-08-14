@@ -28,7 +28,7 @@ package is called *uvcdynctrl*.
 
 Once uvcdynctrl is installed, you need to call it with the XML
 description file of the camera. This needs to be done every time the
-system boots.
+camera is connected.
 
 The XML description file can be found in the tiscamera project
 repository:
