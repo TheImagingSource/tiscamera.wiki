@@ -9,7 +9,7 @@ First of all, ensure that your machine has the required dependencies:
 
 `sudo apt-get install git build-essential pkg-config libglib2.0-dev libusb-dev guvcview`
 
-You can now ready to follow the steps in this document.
+You are now ready to follow the steps in this document.
 
 It is advised to only have one camera connected at a time to prevent confusion.
 
