@@ -34,3 +34,10 @@ To allow interaction with GigE network cameras the aravis library offers a modul
 ### bayer2rgb
 
 For conversion of bayer images to rgb we advise you use this module. 
+
+### Sample pipeline for DFK 41AUC02
+This sample pipeline employs the debayering, auto white balance and auto exposure modules:
+
+`gst-launch-0.10 v4l2src ! video/x-raw-gray,width=1280,height=960,framerate=30/1 ! tis_auto_exposure
+! tiscolorize ! tiswhitebalance ! bayer2rgb ! ffmpegcolorspace ! videoscale ! ximagesink
+`
