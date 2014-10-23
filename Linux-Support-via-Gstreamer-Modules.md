@@ -41,3 +41,4 @@ This sample pipeline employs the debayering, auto white balance and auto exposur
 `gst-launch-0.10 v4l2src ! video/x-raw-gray,width=1280,height=960,framerate=30/1 ! tis_auto_exposure
 ! tiscolorize ! tiswhitebalance ! bayer2rgb ! ffmpegcolorspace ! videoscale ! ximagesink
 `
+Please refer also to [First Steps](https://github.com/TheImagingSource/tiscamera/wiki/First-Steps)
