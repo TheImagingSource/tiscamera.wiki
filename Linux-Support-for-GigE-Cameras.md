@@ -33,3 +33,5 @@ If the static ip is misconfigured and the camera has a address that can not be r
 `camera-ip-conf-cli rescue ip=<IP> subnet=<SUBNET> gateway=<GATEWAY> mac=<MAC>`
 
 To get the mac address of your camera use tools like wireshark to listen to incoming traffic. Your camera should still send pong packets as a response to the discovery pings.
+
+Also have a look at the [Aravis](https://github.com/TheImagingSource/tiscamera/wiki/Aravis) usage in this Wiki.
