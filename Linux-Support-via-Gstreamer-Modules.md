@@ -35,6 +35,11 @@ To allow interaction with GigE network cameras the aravis library offers a modul
 
 For conversion of bayer images to rgb we advise you use this module. 
 
+### How GStreamer searches for modules
+GStreamer uses the `GST_PLUGIN_PATH` environment variable for search paths to modules. It is recommended to set this variable according to your system. An example is
+
+`GST_PLUGIN_PATH=:/home/<user>/tis/tiscamera/src:/home/<user>/.$:/home/<user>/tis`
+
 ### Sample pipeline for DFK 41AUC02
 This sample pipeline employs the debayering, auto white balance and auto exposure modules:
 
