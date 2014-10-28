@@ -1,10 +1,8 @@
 # Getting Started with USB 2.0 cameras on a Raspberry PI
 
-You need to install gcc 4.8 for the new GStreamer pipeline modules
-
 Follow the advises for the firmware update at https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-Cameras
 
-When you finished this taskm you have installed guvcview. Try it and do not be alerted, if you see gray scale only. This is intended, because our cameras do provide bayer raw data only. In the next step, build the gstreamer pipeline modules.
+When you finished this task you have installed guvcview. Try it and do not be alerted, if you see gray scale only. This is intended, because our cameras do provide bayer raw data only. In the next step, build the gstreamer pipeline modules. You need to install gcc 4.8 for compiling them:
 
 `sudo apt-get install gcc-4.8 g++-4.8`
 
@@ -27,7 +25,7 @@ Make sure, you use gcc version 4.8. Call
 
 for checking.
 
-Then some packages need to be installed:
+Then some more packages need to be installed:
 
 `sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base gstreamer0.10-plugins-good gstreamer0.10-plugins-bad`
 
