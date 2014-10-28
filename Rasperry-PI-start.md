@@ -14,16 +14,7 @@ for checking.
 
 Then some packages need to be installed:
 
-`sudo apt-get install autoconf`
-
-`sudo apt-get install libglib2.0`
-
-`sudo apt-get install libudev-dev`
-
-`sudo apt-get install libgstreamer0.10`
-
-`sudo apt-get install gstreamer0.10-plugins-base`
-
+`sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base`
 
 After these packages have been installed, change into the "src" directory of the directory, where you downloaded from the github.
 
