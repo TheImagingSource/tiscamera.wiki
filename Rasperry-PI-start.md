@@ -6,15 +6,20 @@ Follow the advises for the firmware update at https://github.com/TheImagingSourc
 
 When you finished this taskm you have installed guvcview. Try it and do not be alerted, if you see gray scale only. This is intended, because our cameras do provide bayer raw data only. In the next step, build the gstreamer pipeline modules.
 
-`sudo apt-get install gcc-4.8 g++-4.8
+`sudo apt-get install gcc-4.8 g++-4.8`
 
-update-alternatives --remove-all gcc 
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 10
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 30
+`update-alternatives --remove-all gcc`
 
-update-alternatives --remove-all g++ 
-update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 10
-update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 30`
+`update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 10`
+
+`update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 30`
+
+`update-alternatives --remove-all g++`
+
+`update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 10`
+
+`update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 30`
+
 
 Make sure, you use gcc version 4.8. Call
 
