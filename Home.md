@@ -8,6 +8,7 @@
 
 [Linux Support via Gstreamer Modules](https://github.com/TheImagingSource/tiscamera/wiki/Linux-Support-via-Gstreamer-Modules)
 
+[Getting started on Raspberry PI](https://github.com/TheImagingSource/tiscamera/wiki/Raspberry-PI-start)
 
 [Common Image Problems](https://github.com/TheImagingSource/tiscamera/wiki/Common-Image-Problems)
 
