@@ -63,6 +63,4 @@ A sample pipeline for the DFK 72AUC02 using 640x480 at 15 fps is:
 
 The images should be colorized and the exposure time should be set autamtically according the current light 
 situation. Please keep in mind, the Rasperry PI being a little bit too weak for full resolution and frame rate
-of your camera. The videorate module is used to slow down the frame rate to 5 fps, so the Rasberry's CPU load is not too high.
-
-
+of your camera. The videorate module is used to slow down the frame rate to 3 fps, so the Rasberry's CPU load is not too high.
