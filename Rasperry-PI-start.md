@@ -29,7 +29,7 @@ for checking.
 
 Then some packages need to be installed:
 
-`sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base`
+`sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base gstreamer0.10-plugins-good`
 
 After these packages have been installed, change into the "src" directory of the directory, where you downloaded from the github.
 
