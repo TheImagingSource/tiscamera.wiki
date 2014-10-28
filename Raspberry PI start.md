@@ -1,4 +1,4 @@
-# Getting Started with your USB 2.0 on a Rasberry PI
+# Getting Started with USB 2.0 cameras on a Raspberry PI
 
 You need to install gcc 4.8 for the new GStreamer pipeline modules
 
