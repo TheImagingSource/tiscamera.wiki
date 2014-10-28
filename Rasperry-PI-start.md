@@ -57,8 +57,11 @@ Add the  line at the bottom of the file:
 and save.
 
 Now you can try some pipelines as shown at https://github.com/TheImagingSource/tiscamera/wiki/First-Steps at the bottom. 
+A sample pipeline for the DFK 72AUC02 using 640x480 at 15 fps is:
+`gst-launch-0.10 v4l2src ! video/x-raw-gray,width=640,height=480,framerate=14.963/1 ! tis_auto_exposure ! tiscolorize ! tiswhitebalance ! bayer2rgb ! ffmpegcolorspace ! videoscale ! ximagesink` 
 
 The images should be colorized and the exposure time should be set autamtically according the current light 
 situation. Please keep in mind, the Rasperry PI being a little bit too weak for full resolution and frame rate
 of your camera.
+
 
