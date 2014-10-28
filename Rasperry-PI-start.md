@@ -1,16 +1,6 @@
 # Getting Started with your USB 2.0 on a Rasperry PI
 
-You need to install gcc 4.8. Therefore, you may need to update your current version from wheezy to to jessie.
-
-Change all occurrences of "wheezy" to "jessie" in `/etc/apt/source.list`. Enter
-`sudo apt-get update`
-
-`sudo apt-get upgrade`
-
-`sudo rpi-update`
-
-
-Then reboot.
+You need to install gcc 4.8 for the new GStreamer pipeline modules
 
 Follow the advises for the firmware update at https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-Cameras
 
