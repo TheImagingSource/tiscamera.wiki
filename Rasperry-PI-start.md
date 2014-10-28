@@ -52,7 +52,7 @@ For doing this permanently in in the bash, change your ~/.bashrc:
 
 Add the  line at the bottom of the file:  
 
-`     export GST_PLUGIN_PATH=:/home/pi/tiscamera/src`
+`export GST_PLUGIN_PATH="$GST_PLUGIN_PATH:/home/pi/tiscamera/src:$HOME/.gst_plugins:$E_GST_0_10"`
 
 and save.
 
