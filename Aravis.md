@@ -52,6 +52,8 @@ call `autogen.sh`
 
 call `configure` 
 
+call `sudo make install` 
+
 Depending on what you need, you have to call it with different parameter.
 
 The most common are:
