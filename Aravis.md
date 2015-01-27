@@ -43,6 +43,8 @@ gstreamer-video-1.0
 gtk+-3.0  
 libnotify  
 
+## Installing the needed packages
+sudo apt-get install autoconf intltool  python-gobject-dev gobject-introspection gtk-doc-tools libgstreamer0.10-dev python-gst0.10-dev libxml2-dev
 
 ## How to Build
 
