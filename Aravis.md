@@ -125,3 +125,9 @@ This allows us direct access to all functionality the camera offers.
 ```
 
 This is the same for other features GigE cameras have to offer.
+
+## First time video test
+call
+`cd gst-0.10
+././gst-aravis-launch aravissrc ! ffmpegcolorspace ! ximagesink`
+
