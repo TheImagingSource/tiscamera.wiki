@@ -15,6 +15,10 @@ To allow automatic exposure and gain correction, simply but this somewhere in yo
 
 `gst-launch v4l2src ! tis_auto_exposure auto-exposure=true ! ffmpegcolorspace ! xvimagesink`
 
+In case you use a color camera, such as DFK 22, DFK 42 or DFK 72, you should insert the tiscolorize module before the tis_auto_expsoure:
+
+`gst-launch v4l2src ! tiscolorize ! tis_auto_exposure auto-exposure=true ! ffmpegcolorspace ! xvimagesink`
+
 ### tiswhitebalance
 
 Since color cameras only offer bayer images this module tries to automatically correct these issues to allow a correct color display.
