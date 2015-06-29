@@ -131,3 +131,18 @@ call
 `cd gst-0.10
 ././gst-aravis-launch aravissrc ! ffmpegcolorspace ! ximagesink`
 
+If this fails, you may need to set the packet size first. Get the camera name using "arv-tool-0.4". It returns something like:
+
+`The Imaging Source-2051A072`
+
+This is passed for the next property setting:
+
+`arv-tool-0.4 -n "The Imaging Source-2051A072" control GevSCPSPacketSize=1484`
+
+You can also use a bigger packet size:
+
+`arv-tool-0.4 -n "The Imaging Source-2051A072" control GevSCPSPacketSize=2984`
+
+But this works only, if Jumbo Frames are enabled on your network controller.
+
+Bigger packet size works only, if Jumbo Frames are enabled.
