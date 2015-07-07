@@ -21,7 +21,7 @@ When you finished this task you have installed guvcview. Try it and do not be al
 
 Make sure, you use gcc version 4.8. Call
 
-`gcc -version `
+`gcc --version `
 
 for checking.
 
@@ -33,7 +33,7 @@ After these packages have been installed, change into the "src" directory of the
 
 Once in there, call
 
-`./bootstraph.sh`
+`./bootstrap.sh`
 
 `./configure`
 
