@@ -23,6 +23,8 @@ On Debian based systems ( like Ubuntu ), there may already be a binary
 package of this software in the package repositories. The required
 package is called *uvcdynctrl*.
 
+`sudo apt-get install uvcdynctrl`
+
 
 ## Using uvcdynctrl
 
