@@ -14,9 +14,8 @@ to configure the driver.
 
 ## Getting the uvcdynctrl tool 
 
-On Debian based systems ( like Ubuntu ), there may already be a binary
-package of this software in the package repositories. The required
-package is called *uvcdynctrl*. You can try to install it with
+On Debian based systems ( like Ubuntu ), there may already is a binary
+package *uvcdynctrl* in the package repositories. You can try to install it with
 
 `sudo apt-get install uvcdynctrl`
 
