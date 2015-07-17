@@ -25,9 +25,15 @@ Make sure, you use gcc version 4.8. Call
 
 for checking.
 
+Now clone the The Imaging Source repository in order to get tools and GStreamer module source codes:
+
+`git clone https://github.com/theimagingsource/tiscamera`
+
+In your home directory a new directory "tiscamera" was created.
+
 Then some more packages need to be installed:
 
-`sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base gstreamer0.10-plugins-good gstreamer0.10-plugins-bad gstreamer0.10-tools`
+`sudo apt-get install autoconf libglib2.0 libudev-dev libgstreamer0.10 gstreamer0.10-plugins-base gstreamer0.10-plugins-good gstreamer0.10-plugins-bad gstreamer0.10-tools gstreamer-plugins-base0.10-dev`
 
 After these packages have been installed, change into the "src" directory of the directory, where you downloaded from the github.
 
