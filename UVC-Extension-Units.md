@@ -1,4 +1,4 @@
-**Access all properties of the camera**
+**Get access to all properties of the camera**
 
 ## How it works
 
