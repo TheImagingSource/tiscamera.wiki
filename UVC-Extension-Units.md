@@ -14,16 +14,18 @@ to configure the driver.
 
 ## Getting the uvcdynctrl tool 
 
+On Debian based systems ( like Ubuntu ), there may already be a binary
+package of this software in the package repositories. The required
+package is called *uvcdynctrl*. You can try to install it with
+
+`sudo apt-get install uvcdynctrl`
+
+If it is not already installed or available as package:
 The uvcdynctrl tool is part of the libwebcam package. You can download
 and build the library as well as the tool from this location:
 
 http://sourceforge.net/projects/libwebcam/
 
-On Debian based systems ( like Ubuntu ), there may already be a binary
-package of this software in the package repositories. The required
-package is called *uvcdynctrl*.
-
-`sudo apt-get install uvcdynctrl`
 
 
 ## Using uvcdynctrl
