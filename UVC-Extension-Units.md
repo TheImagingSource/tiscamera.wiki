@@ -1,3 +1,5 @@
+**Access all properties of the camera**
+
 ## How it works
 
 UVC compliant cameras use a provision called "extension unit" to
