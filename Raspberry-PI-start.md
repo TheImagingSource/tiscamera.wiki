@@ -1,4 +1,4 @@
-# Getting Started with USB 2.0 cameras on a Raspberry PI
+# Getting Started with USB 2.0 cameras on a Raspberry PI or on other Linux Systems
 
 Follow the advises for the firmware update at https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-Cameras
 
@@ -35,13 +35,15 @@ Add the  line at the bottom of the file:
 
 `export GST_PLUGIN_PATH="$GST_PLUGIN_PATH:/home/pi/tiscamera/src:$HOME/.gst_plugins:$E_GST_0_10"`
 
-and save.
+and save. Or more simply call
+
+`make install`
 
 Now you can try some pipelines as shown at https://github.com/TheImagingSource/tiscamera/wiki/First-Steps at the bottom. 
 A sample pipeline for the DFK 72AUC02 using 640x480 at 15 fps is:
 
-`gst-launch-0.10 v4l2src ! video/x-raw-gray,width=640,height=480,framerate=15/1 !videorate ! video/x-raw-gray,framerate=3/2 ! tis_auto_exposure ! tiscolorize ! tiswhitebalance ! bayer2rgb ! ffmpegcolorspace ! ximagesink` 
+`gst-launch-0.10 v4l2src ! video/x-raw-gray,width=640,height=480,framerate=15/1 ! tisvideobufferfilter ! tis_auto_exposure ! tiscolorize ! queue ! tiswhitebalance ! queue ! bayer2rgb ! queue !ffmpegcolorspace ! ximagesink` 
 
-The images should be colorized and the exposure time should be set autamtically according the current light 
-situation. Please keep in mind, the Rasperry PI being a little bit too weak for full resolution and frame rate
-of your camera. The videorate module is used to slow down the frame rate to 3 fps, so the Rasberry's CPU load is not too high.
+The images should be colorized and the exposure time should be set automatically according the current light 
+situation. Please keep in mind, the Raspberry PI being a little bit too weak for full resolution and frame rate
+of your camera. The "queue" modules are used to distribute the white balancing and debayering on differnt cores or your CPU. Of course, makes sense only, of your CPU has more than one core, like the Raspberry PI 2.
