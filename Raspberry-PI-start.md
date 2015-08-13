@@ -2,30 +2,7 @@
 
 Follow the advises for the firmware update at https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-Cameras
 
-When you finished this task you have installed guvcview. Try it and do not be alerted, if you see gray scale only. This is intended, because our cameras do provide bayer raw data only. In the next step, build the gstreamer pipeline modules. You need to install gcc 4.8 for compiling them:
-
-`sudo apt-get install gcc-4.8 g++-4.8`
-
-`sudo update-alternatives --remove-all gcc`
-
-`sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 10`
-
-`update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 30`
-
-`sudo update-alternatives --remove-all g++`
-
-`sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.6 10`
-
-`sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 30`
-
-
-Make sure, you use gcc version 4.8. Call
-
-`gcc --version `
-
-for checking.
-
-Now clone the The Imaging Source repository in order to get tools and GStreamer module source codes:
+When you finished this task you have installed guvcview. Try it and do not be alerted, if you see gray scale only. This is intended, because our cameras provide bayer raw data only. In the next step, build the Gstreamer pipeline modules. Clone the The Imaging Source repository in order to get tools and GStreamer module source codes:
 
 `git clone https://github.com/theimagingsource/tiscamera`
 
