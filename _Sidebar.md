@@ -4,7 +4,7 @@
 
 **USB**
 
-* [[Getting Started with USB 2.0 CMOSCameras]]
+* [[Getting Started with USB 2.0 CMOS Cameras]]
 * [[UDEV Rules]]
 * [[UVC Extension Units]]
 
