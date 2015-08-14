@@ -1,7 +1,7 @@
 **If you have a CCD camera you do not need a firmware update but simply need to tell the driver
 that it should handle the camera. If you want to know how to do that [go here](https://github.com/TheImagingSource/tiscamera/wiki/UDEV-Rules).**
 
-**The mentioned euvccam-fw tool is for USB 2.0 CMOS camera only. They are:
+**The mentioned euvccam-fw tool is for USB 2.0 CMOS camera only. They are:**
 * DFK 22BUC03
 * DMK 22BUC03
 * DFK 22AUC03
