@@ -1,6 +1,24 @@
 **If you have a CCD camera you do not need a firmware update but simply need to tell the driver
 that it should handle the camera. If you want to know how to do that [go here](https://github.com/TheImagingSource/tiscamera/wiki/UDEV-Rules).**
 
+** The mentioned euvccam-fw tool is for USB 2.0 CMOS camera only. They are:
+* DFK 22BUC03
+* DMK 22BUC03
+* DFK 22AUC03
+* DMK 22AUC03
+* DFK 22AUC03-F
+* DMK 22AUC03-F
+* DFK 42AUC02
+* DFK 42BUC02
+* DFK 72BUC02
+* DMK 72BUC02
+* DFK 72AUC02
+* DMK 72AUC02
+* DFK 72AUC02-F
+* DMK 72AUC02-F
+
+If you have another camera model, the euvvcam-fw program will not handle them.
+
 You will need a machine with a recent Linux distribution to follow the steps in this document.
 
 The distribution used to generate these instructions was Ubuntu 12.04 (precise).
