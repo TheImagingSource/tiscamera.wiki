@@ -2,7 +2,7 @@
 
 [First Steps](https://github.com/TheImagingSource/tiscamera/wiki/First-Steps)
 
-[Getting Started with USB 2.0 CMOS Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-Cameras)
+[Getting Started with USB 2.0 CMOS Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-2.0-CMOS-Cameras)
 
 [Linux Support for GigE Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Linux-Support-for-GigE-Cameras)
 
