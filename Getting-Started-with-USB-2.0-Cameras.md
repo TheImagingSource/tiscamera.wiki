@@ -17,7 +17,7 @@ that it should handle the camera. If you want to know how to do that [go here](h
 * DFK 72AUC02-F
 * DMK 72AUC02-F
 
-If you have another camera model, the euvvcam-fw program will not handle them.
+If you have another camera model, the euvvcam-fw program will **not** handle them.
 
 You will need a machine with a recent Linux distribution to follow the steps in this document.
 
