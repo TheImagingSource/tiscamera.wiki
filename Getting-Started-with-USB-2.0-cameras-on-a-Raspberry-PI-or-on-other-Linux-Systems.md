@@ -43,14 +43,19 @@ situation. Please keep in mind, the Raspberry PI being a little bit too weak for
 of your camera. The "queue" modules are used to distribute the white balancing and debayering on differnt cores or your CPU. Of course, makes sense only, of your CPU has more than one core, like the Raspberry PI 2.
 
 If you have a faster computer than a PI or a different color camera, you can try:
+
 `gst-launch-0.10 v4l2src ! video/x-raw-gray ! tisvideobufferfilter ! tis_auto_exposure ! tiscolorize ! queue ! tiswhitebalance ! queue ! bayer2rgb ! queue ! ffmpegcolorspace ! ximagesink` 
 
 If you have a monochrome camera, starting with "DMK" or "DMM" in its model name, you may try
+
 `gst-launch-0.10 v4l2src ! video/x-raw-gray ! tisvideobufferfilter ! tis_auto_exposure ! ffmpegcolorspace ! ximagesink` 
 
 In case, you have more than one camera connected to your computer, e.g. you use a laptop with an built in web cam, you may need to identify the camera. Enter
+
 `ls /dev/vid*`
+
 It returns e.g.
+
 /dev/video0 /dev/video1
 
 So if /dev/video1 is your The Imaging Source camera, you can enter a pipeline as
