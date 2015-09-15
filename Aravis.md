@@ -129,7 +129,8 @@ This is the same for other features GigE cameras have to offer.
 ## First time video test
 call
 `cd gst-0.10
-././gst-aravis-launch aravissrc ! ffmpegcolorspace ! ximagesink`
+
+./gst-aravis-launch aravissrc ! ffmpegcolorspace ! ximagesink`
 
 If this fails, you may need to set the packet size first. Get the camera name using "arv-tool-0.4". It returns something like:
 
