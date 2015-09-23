@@ -4,9 +4,15 @@ For examples on how to use aravis please take a look at `examples/aravis`.
 
 ## Where to Download
 
-You can download aravis at:
+You can see aravis at:
 
 https://git.gnome.org/browse/aravis/
+
+Downloading is done with
+
+`git clone git://git.gnome.org/aravis`
+
+This creates a new directory "aravis" in your current working directory.
 
 ## Dependencies
 
