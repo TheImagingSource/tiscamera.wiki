@@ -56,8 +56,6 @@ Call `sudo apt-get install autoconf intltool  python-gobject-dev gobject-introsp
 
 call `autogen.sh`
 
-call `configure` 
-
 call `make` 
 
 call `sudo make install` 
