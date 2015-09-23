@@ -12,7 +12,7 @@ Downloading is done with
 
 `git clone git://git.gnome.org/aravis`
 
-This creates a new directory "aravis" in your current working directory.
+This creates a new directory "aravis" in your current working directory. Change into this directory for the further process.
 
 ## Dependencies
 
