@@ -58,6 +58,8 @@ call `autogen.sh`
 
 call `configure` 
 
+call `make` 
+
 call `sudo make install` 
 
 Depending on what you need, you have to call it with different parameter.
