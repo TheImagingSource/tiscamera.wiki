@@ -15,9 +15,9 @@ Now lets check if the camera is up and running:
 | Step | GigE | USB | Firewire | 
 |---|---|---|---|
 | List cameras | arv-tool-0.4 | ls /dev/video* | ls /dev/fw* |
-| Get a live stream | arvviewer | guvcview(1) | coriander(1) |
+| Get a live stream | arvviewer | qv4l2(1) | coriander(1) |
 
-(1): These are applications you can install through your package manager.
+(1): You can install these are applications through your package manager.
 
 When attaching your camera you should be able to see a new device.
 By opening the camera with the live application you should see a live stream and be able to adjust some basic settings.
