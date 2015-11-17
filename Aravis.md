@@ -85,6 +85,11 @@ If you want to see the actual compile commands
 
 For an overview over all available arguments try `configure --help`
 
+In case the library is built with
+`./autogen.sh --enable-viewer --enable-introspection=yes`
+some more packages are needed:
+`sudo apt-get install libgirepository1.0-dev libnotify-dev lib-gtk-3-dev`
+
 ## General Approach
 
 If a camera capability is not part of arvcamera (e.g. zoom, iris or focus) you can use
