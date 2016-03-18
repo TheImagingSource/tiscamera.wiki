@@ -67,7 +67,7 @@ The most common are:
 #####--enable-viewer
 Builds the aravis example application that allows basic interaction with your camera. The viewer needs GTK+3 and libnotify. It is installed with 
 
-`sudo apt-get install libgtk-3-dev libnotify-dev libgstreamer1.0  libgstreamer-plugins-base1.0-dev`
+`sudo apt-get install libgtk-3-dev libnotify-dev libgstreamer1.0  libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-bad`
 
 #####--enable-gst-plugin
 Build the aravis gstreamer plugin.
