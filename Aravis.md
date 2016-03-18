@@ -65,7 +65,8 @@ Depending on what you need, you have to call it with different parameter.
 The most common are:
 
 #####--enable-viewer
-Builds the aravis example application that allows basic interaction with your camera.
+Builds the aravis example application that allows basic interaction with your camera. The viewer needs GTK+3. It is installed with 
+`sudo apt-get install libgtk-3-dev`
 
 #####--enable-gst-plugin
 Build the aravis gstreamer plugin.
