@@ -23,6 +23,10 @@ Once in there, enter
 
 `./configure`
 
+If Aravis support for GigE cameras is wanted, call
+
+`./configure  --enable-aravis`
+
 If configure does not show errors, enter 
 
 `make`
