@@ -66,6 +66,7 @@ The most common are:
 
 #####--enable-viewer
 Builds the aravis example application that allows basic interaction with your camera. The viewer needs GTK+3 and libnotify. It is installed with 
+
 `sudo apt-get install libgtk-3-dev libnotify-dev libgstreamer1.0  libgstreamer-plugins-base1.0-dev`
 
 #####--enable-gst-plugin
@@ -80,6 +81,9 @@ Build the aravis documentation.
 #####--enable-introspection=yes
 Allow interaction with aravis trough gobject introspection. This allows usage of aravis in 
 non-c based languages like Python or Perl.
+
+On Ubuntu / Debian it is
+`sudo apt-get install libgirepository1.0-dev`
 
 #####--disable-silent-rules
 If you want to see the actual compile commands
