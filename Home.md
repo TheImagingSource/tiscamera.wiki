@@ -12,4 +12,4 @@
 
 [Common Image Problems](https://github.com/TheImagingSource/tiscamera/wiki/Common-Image-Problems)
 
-![GStreamer in C++/QT application](https://github.com/TheImagingSource/theimagingsource.github.io/blob/master/images/develop.png)
+[[images/develop.png]]
