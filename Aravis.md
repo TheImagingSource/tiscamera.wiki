@@ -6,11 +6,11 @@ For examples on how to use aravis please take a look at `examples/aravis`.
 
 You can see aravis at:
 
-https://git.gnome.org/browse/aravis/
+https://github.com/AravisProject/aravis
 
 Downloading is done with
 
-`git clone git://git.gnome.org/aravis`
+`git clone https://github.com/AravisProject/aravis.git`
 
 This creates a new directory "aravis" in your current working directory. Change into this directory for the further process.
 
