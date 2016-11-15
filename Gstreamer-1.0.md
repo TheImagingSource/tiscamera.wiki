@@ -10,7 +10,7 @@ It describes how to use plugins without installation and how to retrieve more in
 ### tcamsrc
 
 Our general purpose gstreamer source for all cameras. You can use this to address USB and GigE cameras.
-Retrieve video streams and adjust properties through gobject introspection.
+Retrieve video streams and adjust properties through [[gobject introspection|Introspection]].
 
 To address a specific camera simply refer to it through its serial number
 
