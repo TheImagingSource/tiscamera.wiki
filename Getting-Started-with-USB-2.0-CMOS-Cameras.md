@@ -17,136 +17,40 @@ that it should handle the camera. If you want to know how to do that [go here](h
 * DFK 72AUC02-F
 * DMK 72AUC02-F
 
-If you have another camera model, the euvvcam-fw program will **not** handle them.
+If you have another camera model, this guide is not for you.
+
+**If you have a kernel <= 3.13 you will have to continue using the legacy solution.**
+This guide is intended to upgrade your camera firmware to a point where it can be used under both Windows and Linux.
 
 You will need a machine with a recent Linux distribution to follow the steps in this document.
 
-The distribution used to generate these instructions was Ubuntu 12.04 (precise).
-
-First of all, ensure that your machine has the required dependencies:
-
-`sudo apt-get install git build-essential pkg-config libglib2.0-dev libusb-dev guvcview`
-
-You are now ready to follow the steps in this document.
-
 It is advised to only have one camera connected at a time to prevent confusion.
 
-**Important: Please only follow these steps if you want to use the camera under Linux.
-If you want to use your camera under Windows we advice to return to your original firmware.**
-
-
 ## Getting and Building the Firmware Tool
-Lets start with getting the current version of the tools and software. CD into a working directory and run the following command:
 
-`git clone https://github.com/TheImagingSource/tiscamera.git`
- 
-You should get some output similar to this:
+Build the tiscamera project as described in the README.md in the root directory.
 
-> Cloning into 'tiscamera'...  
-> remote: Counting objects: 14, done.  
-> remote: Finding sources: 100% (14/14), done.  
-> remote: Total 14 (delta 1)  
-> Unpacking objects: 100% (14/14), done.  
+    cd <tiscamera>/build/tools/firmware-update
 
-Now we can build the firmware tool:
+To list all available cameras:
 
-`cd tiscamera/tools/euvccam-fw/`  
-`make`  
+    sudo ./firmware-update -l
 
-> gcc -O0 -g -o euvccam-fw euvccam-fw.c `pkg-config --cflags --libs libusb glib-2.0`
+To get information about the current state of your camera:
 
+    sudo ./firmware-update -id <SERIAL>
 
-Check if the tool is working and detects your camera correctly:
+If you have a color camera, select the dfk firmware for your camera model.
+If you have a monochrome camera, select the dmk firmware for your camera model.
 
-`sudo ./euvccam-fw -p`  
-> Manufacturer String: The Imaging Source  
-> Product String: DFK 72UC02  
-> Serial Number String: 12345678  
-> PID: 8207  
-> Flags: 0  
- 
+The firmware tool will reject a firmware file that does not match your camera.
 
-## Switch Camera Interface Mode and Color Format
+For the DFx 72UC cameras use the following command:
 
-To be able to use the camera with standard software, you need to switch the interface mode to UVC mode and the color format to monochrome.
+`sudo ./firmware-update -ud <SERIAL> -f ../../../data/firmware/usb2/dfk72uc02_3012.euvc `
 
-**IMPORTANT:**
-Even if you have a color camera, you still have to use the monochrome firmware.
-This is because the UVC driver does not correctly propagate the image formats.
-The image your color camera outputs will still be in color, you only have to declare it as such.
+For the DFx 42UC cameras, use the following command:
 
-Select the correct firmware version according to your camera model. The firmware tool will reject a firmware file that does not match your camera.
+`sudo ./firmware-update -ud <SERIAL> ../../../data/firmware/usb2/dfk42uc03_3014.euvc `
 
-For the Dxx 72UC cameras, use the following command:
-
-`sudo ./euvccam-fw -u ../../data/firmware/usb2/dmk72uc02_129.euvc `
-
-For the Dxx 22UC cameras, use the following command:
-
-`sudo ./euvccam-fw -u ../../data/firmware/usb2/dmk22uc03_135.euvc `
- 
-
-You should get an output similar to this:
-
-> firmware basename: 'files/dfk72uc02_[0-9]*.euvc'  
-> ->using file: 'dmk72uc02_129.euvc'  
-> ->backup file: 'backups/backup_0.euvc'  
-> Upload firmware version: 129  
-> Creating backup file...  
-> Current config: Vendor = 'The Imaging Source', Product = 'DFK 72UC02', Serial = '12345678'  
-> Uploading image file...  
-> 0k written  
-> 1k written  
-> 2k written  
-> 3k written  
-> 4k written  
-> 5k written  
-> 6k written  
-> 7k written  
-> 8k written  
-> 9k written  
-> 10k written  
-> 11k written  
-> 12k written  
-> 13k written  
-> 14k written  
-> 15k written  
-> Updating strings...  
-> !!! IMPORTANT !!!  
-> Please save this application and the backup files for future reference!  
-> A backup of the old firmware was created here: backups/backup_0.euvc  
-> To return to the original firmware, use the following command:  
-> ./euvccam-fw -u backups/backup_0.euvc
- 
-
-**After that, disconnect and reconnect the camera!**
-
-Now we need to put the camera into UVC mode. This is done with the following command:
-
- tiscamera/tools/euvccam-fw$ `sudo ./euvccam-fw -m uvc`
- Switching camera to UVC mode
- 
-
-After that, disconnect and reconnect the camera, once again!
-
-Lets check whether it worked:
-
-`sudo ./euvccam-fw -p`
-> Manufacturer String: The Imaging Source  
-> Product String: DFK 72UC02  
-> Serial Number String: 12345678  
-> PID: 8307  
-> Flags: 1  
-
-The PID is 0x8307 now and Flags are set to 1 which indicates that the UVC mode is in effect.
-
-### Returning to Factory Defaults
-
-To undo the modifications above, you can upload a backup of the EEprom image that was created during the firmware update.
-
-This is done by running the following command:
-
- `tiscamera/tools/euvccam-fw$ sudo ./euvccam-fw -u backups/backup_0.euvc `
- 
-
-Note: You may need to change the backup number, if you uploaded more than one backup!
+Once the firmware update ends successfully your USB2.0 camera will run color under Windows and Linux.
