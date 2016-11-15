@@ -11,5 +11,6 @@
 
 **General**
 
+* [[Gstreamer-1.0]]
 * [[Compatability-List]]
 * [[FAQ]]
