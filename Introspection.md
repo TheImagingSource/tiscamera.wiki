@@ -1,6 +1,4 @@
 
-# TCam Introspection
-
 To allow the usage of our cameras in many languages we use gobject introspection.
 
 To use this interface you have to use our gstreamer modules.
