@@ -54,6 +54,7 @@ For the DFx 42UC cameras, use the following command:
 `sudo ./firmware-update -ud <SERIAL> ../../../data/firmware/usb2/dfk42uc03_3014.euvc `
 
 Once the firmware update ends successfully your USB2.0 camera will run color under Windows and Linux.
+## Firmware files:
 
 | Camera  | Linux   | Windows   | 
 |---|---|---|
@@ -64,11 +65,15 @@ Once the firmware update ends successfully your USB2.0 camera will run color und
 | DFK 22AUC03-F |dmk22uc03_163_uvc.euvc*|dfk22uc03_135.euvc|
 | DMK 22AUC03-F |dmk22uc03_163_uvc.euvc*|dmk22uc03_145.euvc|
 | DFK 42AUC02 |dfk42uc03_3014.euvc|dfk42uc03_143.euvc|
-| DFK 42BUC02 |dFf42uc03_3014.euvc|dfk42uc03_143.euvc|
+| DFK 42BUC02 |df42uc03_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC02 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
 | DMK 42BUC02 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
 | DFK 42AUC02-F |dfk42uc03_af_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC02-F |dmk42uc03_af_3014.euvc|dmk42uc03_143.euvc|
+| DFK 42AUE02 |dmk42ue03_4001_uvc.euvc*|n/a|
+| DMK 42AUE02 |dmk42ue03_4001_uvc.euvc*|n/a|
+| DFK 42BUE02 |dmk42ue03_4001_uvc.euvc*|n/a|
+| DMK 42BUE02 |dmk42ue03_4001_uvc.euvc*|n/a|
 | DFK 72AUC02 |dmk72uc02_162_uvc.euvc*|dfk72uc02_129.euvc|
 | DMK 72AUC02 |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
 | DFK 72BUC02 |dmk72uc02_162_uvc.euvc*|dfk72uc02_129.euvc|
