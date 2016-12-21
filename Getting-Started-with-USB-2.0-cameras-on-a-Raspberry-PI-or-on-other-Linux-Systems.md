@@ -1,4 +1,5 @@
 # Getting Started with USB cameras on a Raspberry PI or on other Linux Systems
+** This is for GStreamer 0.10 and the tiscamera gstreamer-0.10 branch! **
 
 In case you use an USB 2.0 CMOS camera, e.g. DFK 72BUC02, DFK 22BUC03, DFK 42BUC02 and so on, please follow the advises for the firmware update at https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-2.0-CMOS-Cameras.
 If you use an USB 3.0 camera, e.g. DFK 23U*, **no firmware update is necessary**.
@@ -6,9 +7,9 @@ If you use an USB 3.0 camera, e.g. DFK 23U*, **no firmware update is necessary**
 When you finished this task you have installed guvcview. Try it and do not be alerted, if you see gray scale image only. This is intended, because our cameras provide bayer raw data only. (On ARM CPUs guvcview may does not work caused by a known error querying the CPU clock or similar.)
 In the next step, build the Gstreamer pipeline modules. Clone the The Imaging Source repository in order to get tools and GStreamer module source codes:
 
-`git clone https://github.com/theimagingsource/tiscamera`
+`git clone https://github.com/theimagingsource/tiscamera -b gstreamer-0.10 tiscamera-0.10`
 
-In your home directory or your current directory a new directory "tiscamera" was created.
+In your home directory or your current directory a new directory "tiscamera-0.10" was created.
 
 Then some more packages need to be installed, so please enter:
 
