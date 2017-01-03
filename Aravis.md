@@ -8,11 +8,9 @@ You can see aravis at:
 
 https://github.com/AravisProject/aravis
 
-Downloading is done with
+Download the current stable release here:
 
-`git clone https://github.com/AravisProject/aravis.git`
-
-This creates a new directory "aravis" in your current working directory. Change into this directory for the further process.
+http://ftp.gnome.org/pub/GNOME/sources/aravis/0.4/
 
 ## Dependencies
 
