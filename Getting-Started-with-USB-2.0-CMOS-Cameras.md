@@ -22,6 +22,8 @@ If you have another camera model, this guide is not for you.
 **If you have a kernel <= 3.13 you will have to continue using the legacy solution.**
 This guide is intended to upgrade your camera firmware to a point where it can be used under both Windows and Linux.
 
+If you use a **DxK 22** model, the new firmware **3017** (or higher) is for Linux and Windows. If this firmware is already in your camera, you do not need to update it. Also if you switch to Windows a firmware update is not necessary with version 3017.
+
 You will need a machine with a recent Linux distribution to follow the steps in this document.
 
 It is advised to only have one camera connected at a time to prevent confusion.
@@ -58,12 +60,12 @@ Once the firmware update ends successfully your USB2.0 camera will run color und
 
 | Camera  | Linux   | Windows   | 
 |---|---|---|
-| DFK 22BUC03 |dmk22uc03_163_uvc.euvc*|dfk22uc03_135.euvc|
-| DMK 22BUC03 |dmk22uc03_163_uvc.euvc*|dmk22uc03_145.euvc|
-| DFK 22AUC03 |dmk22uc03_163_uvc.euvc*|dfk22uc03_135.euvc|
-| DMK 22AUC03 |dmk22uc03_163_uvc.euvc*|dmk22uc03_145.euvc|
-| DFK 22AUC03-F |dmk22uc03_163_uvc.euvc*|dfk22uc03_135.euvc|
-| DMK 22AUC03-F |dmk22uc03_163_uvc.euvc*|dmk22uc03_145.euvc|
+| DFK 22BUC03 |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMK 22BUC03 |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
+| DFK 22AUC03 |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMK 22AUC03 |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
+| DFK 22AUC03-F |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMK 22AUC03-F |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
 | DFK 42AUC03 |dfk42uc03_3014.euvc|dfk42uc03_143.euvc|
 | DFK 42BUC03 |df42uc03_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC03 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
