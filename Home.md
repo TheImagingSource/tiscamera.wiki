@@ -6,8 +6,6 @@
 
 [Linux Support for GigE Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Linux-Support-for-GigE-Cameras)
 
-[Getting Started with USB 2.0 cameras on a Raspberry PI or on other Linux Systems](https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-2.0-cameras-on-a-Raspberry-PI-or-on-other-Linux-Systems)
-
 [Common Image Problems](https://github.com/TheImagingSource/tiscamera/wiki/Common-Image-Problems)
 
 [[images/develop.png]]
