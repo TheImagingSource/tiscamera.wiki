@@ -8,16 +8,29 @@ that it should handle the camera. If you want to know how to do that [go here](h
 * DMK 22AUC03
 * DFK 22AUC03-F
 * DMK 22AUC03-F
-* DFK 42AUC02
+* DFM 22BUC03-ML
+* DMM 22BUC03-ML
+* DFM 22AUC03-ML
+* DMM 22AUC03-ML
+* DFM 22AUC03-F
+* DMM 22AUC03-F
+* DMK 42AUC02
 * DFK 42BUC02
+* DMM 42AUC02-ML
+* DFM 42BUC02-ML
 * DFK 72BUC02
 * DMK 72BUC02
 * DFK 72AUC02
-* DMK 72AUC02
 * DFK 72AUC02-F
 * DMK 72AUC02-F
+* DMM 72BUC02-ML
+* DFM 72AUC02-ML
+* DFM 72AUC02-F
+* DMM 72AUC02-F
 
 If you have another camera model, this guide is not for you.
+
+The board camera models (DxM) use exactly the same firmware as housed (DxK) ones.
 
 **If you have a kernel <= 3.13 you will have to continue using the legacy solution.**
 This guide is intended to upgrade your camera firmware to a point where it can be used under both Windows and Linux.
@@ -66,10 +79,16 @@ Once the firmware update ends successfully your USB2.0 camera will run color und
 | DMK 22AUC03 |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
 | DFK 22AUC03-F |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
 | DMK 22AUC03-F |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
+| DFM 22BUC03-ML |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMM 22BUC03-ML |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
+| DFM 22AUC03-ML |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMM 22AUC03-ML |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
+| DFM 22AUC03-F |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
+| DMM 22AUC03-F |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
 | DFK 42AUC03 |dfk42uc03_3014.euvc|dfk42uc03_143.euvc|
-| DFK 42BUC03 |df42uc03_3014.euvc|dfk42uc03_143.euvc|
+| DFM 42BUC03-ML |df42uc03_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC03 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
-| DMK 42BUC03 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
+| DMM 42BUC03-ML |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
 | DFK 42AUC03-F |dfk42uc03_af_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC03-F |dmk42uc03_af_3014.euvc|dmk42uc03_143.euvc|
 | DFK 42AUE03 |dmk42ue03_4001_uvc.euvc*|n/a|
@@ -82,6 +101,13 @@ Once the firmware update ends successfully your USB2.0 camera will run color und
 | DMK 72BUC02 |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
 | DFK 72AUC02-F |dmk72uc02_162_uvc.euvc*|dfk72uc02_129.euvc|
 | DMK 72AUC02-F |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
+| DFM 72AUC02-ML |dfk72uc02_3012.euvc|dfk72uc02_129.euvc|
+| DMM 72AUC02-ML |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
+| DFM 72BUC02-ML |dfk72uc02_3012.euvc|dfk72uc02_129.euvc|
+| DMM 72BUC02-ML |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
+| DFM 72AUC02-F |dmk72uc02_162_uvc.euvc*|dfk72uc02_129.euvc|
+| DMM 72AUC02-F |dmk72uc02_162_uvc.euvc*|dmk72uc02_129.euvc|
+
 
 *) Monofirmware only.
 
