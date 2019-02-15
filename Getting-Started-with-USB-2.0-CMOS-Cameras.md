@@ -66,7 +66,7 @@ For the DFx 72UC cameras use the following command:
 
 For the DFx 42UC cameras, use the following command:
 
-`sudo ./firmware-update -ud <SERIAL> ../../../data/firmware/usb2/dfk42uc03_3014.euvc `
+`sudo ./firmware-update -ud <SERIAL> -f ../../../data/firmware/usb2/dfk42uc03_3014.euvc `
 
 Once the firmware update ends successfully your USB2.0 camera will run color under Windows and Linux.
 ## Firmware files:
