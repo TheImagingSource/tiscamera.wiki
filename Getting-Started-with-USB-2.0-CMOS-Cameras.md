@@ -86,7 +86,7 @@ Once the firmware update ends successfully your USB2.0 camera will run color und
 | DFM 22AUC03-F |dfk22uc03_3017.euvc|dfk22uc03_3017.euvc|
 | DMM 22AUC03-F |dmk22uc03_3017.euvc|dmk22uc03_3017.euvc|
 | DFK 42AUC03 |dfk42uc03_3014.euvc|dfk42uc03_143.euvc|
-| DFM 42BUC03-ML |df42uc03_3014.euvc|dfk42uc03_143.euvc|
+| DFM 42BUC03-ML |dfk42uc03_3014.euvc|dfk42uc03_143.euvc|
 | DMK 42BUC03 |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
 | DMM 42BUC03-ML |dmk42uc03_3014.euvc|dmk42uc03_143.euvc|
 | DFK 42AUC03-F |dfk42uc03_af_3014.euvc|dfk42uc03_143.euvc|
