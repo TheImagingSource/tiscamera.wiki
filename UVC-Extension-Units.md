@@ -60,3 +60,11 @@ sudo cp <tiscamera>/data/uvc-extensions/*.xml /usr/share/uvcdynctrl/data/199e
 ```
 
 Now everytime you connect a camera the uvc extension units should load automatically.
+
+## Disable debug logging
+The uvcdynctrl tends to log a lot of text by default. This should be stopped by change the setting
+`debug = 1 `
+to
+`debug = 0 `
+in the file
+`/lib/udev/uvcdynctr`
