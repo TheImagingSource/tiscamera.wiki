@@ -1,11 +1,6 @@
-# Welcome to the tiscamera wiki!
+For an up to date documentation, visit:
 
-[First Steps](https://github.com/TheImagingSource/tiscamera/wiki/First-Steps)
+https://www.theimagingsource.com/documentation/tiscamera/
 
-[Getting Started with USB 2.0 CMOS Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Getting-Started-with-USB-2.0-CMOS-Cameras)
-
-[Linux Support for GigE Cameras](https://github.com/TheImagingSource/tiscamera/wiki/Linux-Support-for-GigE-Cameras)
-
-[Common Image Problems](https://github.com/TheImagingSource/tiscamera/wiki/Common-Image-Problems)
-
-[[images/develop.png]]
+Still have questions?  
+Write us a mail: support@theimagingsource.com
